@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "qline",
+	"name": "qline",
+	"shortname": "QLine",
+	"description": "Trigger marker jumps and navigation in QLine, a teleprompter-style script/marker running app, over its local HTTP API.",
+	"version": "0.1.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/lachi3/companion-module-qline.git",
+	"bugs": "https://github.com/lachi3/companion-module-qline/issues",
+	"maintainers": [
+		{
+			"name": "Lachlan Davis",
+			"email": "Lachdavis@outlook.com"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "QLine",
+	"products": ["QLine"],
+	"keywords": ["teleprompter", "markers", "script"]
+}
